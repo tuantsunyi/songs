@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>和紙の心</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            padding-bottom: 50vh;
+        }
+
+        h1 {
+            margin-top: 210px;
+            padding-left: 5px;
+            font-size: 24px;
+        }
+
+        .lyrics-line {
+            cursor: pointer;
+            margin: 1px 0;
+            font-size: 16px;
+            padding-left: 10px;
+        }
+
+        .lyrics-line:first-of-type {
+            margin-top: 10px;
+        }
+
+        .active-line {
+            color: red;
+            font-weight: bold;
+        }
+
+        #pauseButton {
+            position: fixed;
+            bottom: 20px;
+            right: 5px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+            z-index: 1100;
+        }
+
+        #pauseButton:hover {
+            background-color: #0056b3;
+        }
+
+        #player {
+            position: fixed;
+            top: 10px;
+            padding-left: 5px;
+            z-index: 1000;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>和紙の心</h1>
+
+    <div id="player" style="margin-bottom: 20px;"></div>
+
+    <div id="lyrics">
+
+<p class="lyrics-line" data-time="13"> <ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>沈<rt>しず</rt></ruby>めて <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">將雙手浸入冰冷的水中</span></p>
+<p class="lyrics-line" data-time="19"> <ruby>一枚<rt>いちまい</rt></ruby>ずつ<ruby>漉<rt>す</rt></ruby>くていく<ruby>光<rt>ひかり</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一張一張抄製而成的光</span></p>
+<p class="lyrics-line" data-time="26"> <ruby>指<rt>ゆび</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなったし <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">手指已經凍得通紅</span></p>
+<p class="lyrics-line" data-time="29"> <ruby>痺<rt>しび</rt></ruby>れてもまだ やめられない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使麻木了，依然無法停下</span></p>
+<p class="lyrics-line" data-time="39"> <ruby>名前<rt>なまえ</rt></ruby>は<ruby>残<rt>のこ</rt></ruby>らない　でも<ruby>手<rt>て</rt></ruby>は<ruby>覚<rt>おぼ</rt></ruby>えてる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">姓名不曾留下，但雙手仍然記得</span></p>
+<p class="lyrics-line" data-time="46"> <ruby>薄<rt>うす</rt></ruby>くて　<ruby>強<rt>つよ</rt></ruby>くて　<ruby>透<rt>す</rt></ruby>き<ruby>通<rt>とう</rt></ruby>る <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">輕薄、堅韌而通透</span></p>
+<p class="lyrics-line" data-time="53"> <ruby>和紙<rt>わし</rt></ruby>みたいなこの<ruby>国<rt>くに</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">這個如同和紙般的國度</span></p>
+<p class="lyrics-line" data-time="60"> <ruby>千回<rt>せんかい</rt></ruby><ruby>破<rt>やぶ</rt></ruby>れても　<ruby>千回<rt>せんかい</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使破裂千次，也要修補千次</span></p>
+<p class="lyrics-line" data-time="63"> <ruby>繕<rt>つくろ</rt></ruby>う<ruby>見<rt>み</rt></ruby>えない<ruby>糸<rt>いと</rt></ruby>が<ruby>繋<rt>つな</rt></ruby>いでる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">看不見的修補之線，依然將一切相連</span></p>
+<p class="lyrics-line" data-time="67"> <ruby>千年<rt>せんねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>が　<ruby>今<rt>いま</rt></ruby>もここにある <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">千年前的光芒，如今依然存在於此</span></p>
+<p class="lyrics-line" data-time="87"> <ruby>割<rt>わ</rt></ruby>れた<ruby>茶碗<rt>ちゃわん</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てないで <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">不要丟棄破裂的茶碗</span></p>
+<p class="lyrics-line" data-time="91"> <ruby>金<rt>きん</rt></ruby>の<ruby>線<rt>せん</rt></ruby>で<ruby>継<rt>つ</rt></ruby>ぎ<ruby>直<rt>なお</rt></ruby>す <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">用金色的線重新接合</span></p>
+<p class="lyrics-line" data-time="94"> <ruby>傷<rt>きず</rt></ruby>が<ruby>景色<rt>けしき</rt></ruby>に<ruby>変<rt>か</rt></ruby>わるんだ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">傷痕終將化為一道風景</span></p>
+<p class="lyrics-line" data-time="97"> <ruby>壊<rt>こわ</rt></ruby>れたことが<ruby>意味<rt>いみ</rt></ruby>になる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">曾經的破碎，也有了意義</span></p>
+<p class="lyrics-line" data-time="101"> <ruby>金継<rt>きんつ</rt></ruby>ぎの<ruby>器<rt>うつわ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>が　<ruby>新品<rt>しんぴん</rt></ruby>より<ruby>高<rt>たか</rt></ruby>く<ruby>売<rt>う</rt></ruby>れる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">經過金繼修復的器皿，反而能比新品賣出更高的價格</span></p>
+<p class="lyrics-line" data-time="107"> それがこの<ruby>国<rt>くに</rt></ruby>の<ruby>答<rt>こた</rt></ruby>え <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">那就是這個國度的答案</span></p>
+<p class="lyrics-line" data-time="114"> <ruby>薄<rt>うす</rt></ruby>くて　<ruby>強<rt>つよ</rt></ruby>くて　<ruby>温<rt>あたた</rt></ruby>かい <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">輕薄、堅韌而溫暖</span></p>
+<p class="lyrics-line" data-time="121"> <ruby>和紙<rt>わし</rt></ruby>みたいな<ruby>人<rt>にん</rt></ruby>の<ruby>手<rt>て</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">人們如同和紙般的雙手</span></p>
+<p class="lyrics-line" data-time="128"> <ruby>急<rt>いそ</rt></ruby>がずに<ruby>一枚<rt>いちまい</rt></ruby>ずつ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">不急不躁，一張接著一張</span></p>
+<p class="lyrics-line" data-time="131"> <ruby>時間<rt>じかん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねて<ruby>丈夫<rt>じょうぶ</rt></ruby>になる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">隨著歲月的累積，變得更加堅韌</span></p>
+<p class="lyrics-line" data-time="135"> <ruby>早<rt>はや</rt></ruby>いものより<ruby>残<rt>のこ</rt></ruby>るもの <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">比起追求快速，更珍惜能夠長久留存的事物</span></p>
+<p class="lyrics-line" data-time="141"> <ruby>僕<rt>ぼく</rt></ruby>の<ruby>心<rt>こころ</rt></ruby>も<ruby>割<rt>わ</rt></ruby>れたことがある <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我的心也曾經破碎過</span></p>
+<p class="lyrics-line" data-time="148"> <ruby>治<rt>なお</rt></ruby>らないと<ruby>思<rt>おも</rt></ruby>ってた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">曾以為再也無法癒合</span></p>
+<p class="lyrics-line" data-time="155"> でもこの<ruby>国<rt>くに</rt></ruby>は<ruby>教<rt>おし</rt></ruby>えてくれた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">然而這個國度教會了我</span></p>
+<p class="lyrics-line" data-time="162"> <ruby>金<rt>かね</rt></ruby>で<ruby>継<rt>つ</rt></ruby>げばいいんだよって <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">只要用金重新接合就好了</span></p>
+<p class="lyrics-line" data-time="168"> <ruby>薄<rt>うす</rt></ruby>くて　<ruby>強<rt>つよ</rt></ruby>くて　<ruby>透<rt>す</rt></ruby>き<ruby>通<rt>とう</rt></ruby>る <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">輕薄、堅韌而通透</span></p>
+<p class="lyrics-line" data-time="175"> <ruby>和紙<rt>わし</rt></ruby>みたいなこの<ruby>国<rt>くに</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">這個如同和紙般的國度</span></p>
+<p class="lyrics-line" data-time="182"> <ruby>名<rt>な</rt></ruby>もなき<ruby>手<rt>て</rt></ruby>が<ruby>毎日<rt>まいにち</rt></ruby><ruby>作<rt>つく</rt></ruby>ってる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">無名的雙手，每天默默地製作著</span></p>
+<p class="lyrics-line" data-time="186"> <ruby>僕<rt>ぼく</rt></ruby>の<ruby>命<rt>いのち</rt></ruby>も <ruby>一枚<rt>いちまい</rt></ruby>の<ruby>紙<rt>かみ</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我的生命，也是一張紙</span></p>
+<p class="lyrics-line" data-time="189"> <ruby>光<rt>ひかり</rt></ruby>にかざせば まだ<ruby>透<rt>す</rt></ruby>ける <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">迎向光芒，依然能夠透出光亮</span></p>
+<p class="lyrics-line" data-time="201"> すうっ さらり　<ruby>水<rt>みず</rt></ruby>が<ruby>紙<rt>かみ</rt></ruby>になっていく <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">輕輕地、悄然地，水漸漸化為紙張</span></p>
+
+    </div>
+
+    <button id="pauseButton">Pause</button>
+
+    <script>
+
+        let player;
+        let playerReady = false;
+        let currentLine = null;
+        let timer = null;
+
+        const lines = Array.from(
+            document.querySelectorAll('.lyrics-line')
+        );
+
+
+        // ==========================================
+        // YOUTUBE PLAYER INITIALIZATION
+        // ==========================================
+
+        function onYouTubeIframeAPIReady() {
+
+            player = new YT.Player('player', {
+
+                height: '198',
+                width: '352',
+
+                videoId: '3O0LnBXPl28',
+
+                playerVars: {
+                    playsinline: 1
+                },
+
+                events: {
+
+                    onReady: function () {
+                        playerReady = true;
+                    },
+
+                    onStateChange: onPlayerStateChange
+                }
+            });
+        }
+
+
+        // ==========================================
+        // HIGHLIGHT ACTIVE LYRIC
+        // ==========================================
+
+        function highlightLyric(currentTime) {
+
+            let activeLine = null;
+
+            for (let i = 0; i < lines.length; i++) {
+
+                const startTime = parseFloat(
+                    lines[i].getAttribute('data-time')
+                );
+
+                const endTime = i + 1 < lines.length
+                    ? parseFloat(
+                        lines[i + 1].getAttribute('data-time')
+                      )
+                    : Infinity;
+
+                if (
+                    currentTime >= startTime &&
+                    currentTime < endTime
+                ) {
+
+                    activeLine = lines[i];
+                    break;
+                }
+            }
+
+            if (activeLine === currentLine) {
+                return;
+            }
+
+            if (currentLine) {
+
+                currentLine.classList.remove(
+                    'active-line'
+                );
+            }
+
+            currentLine = activeLine;
+
+            if (currentLine) {
+
+                currentLine.classList.add(
+                    'active-line'
+                );
+
+                scrollToActiveLine(currentLine);
+            }
+        }
+
+
+        // ==========================================
+        // MONITOR VIDEO PLAYBACK
+        // ==========================================
+
+        function onPlayerStateChange(event) {
+
+            if (timer !== null) {
+
+                clearInterval(timer);
+                timer = null;
+            }
+
+            if (playerReady) {
+
+                highlightLyric(
+                    player.getCurrentTime()
+                );
+            }
+
+            if (event.data === YT.PlayerState.PLAYING) {
+
+                timer = setInterval(function () {
+
+                    highlightLyric(
+                        player.getCurrentTime()
+                    );
+
+                }, 100);
+            }
+        }
+
+
+        // ==========================================
+        // CLICK LYRIC TO SEEK AND PLAY
+        // ==========================================
+
+        lines.forEach(function (line) {
+
+            line.addEventListener('click', function () {
+
+                if (!playerReady) {
+                    return;
+                }
+
+                const time = parseFloat(
+                    this.getAttribute('data-time')
+                );
+
+                player.seekTo(time, true);
+
+                player.playVideo();
+
+                highlightLyric(time);
+            });
+        });
+
+
+        // ==========================================
+        // PAUSE BUTTON
+        // ==========================================
+
+        document.getElementById(
+            'pauseButton'
+        ).addEventListener('click', function () {
+
+            if (playerReady) {
+
+                player.pauseVideo();
+            }
+        });
+
+
+        // ==========================================
+        // SCROLL ACTIVE LYRIC TO CENTER
+        // ==========================================
+
+        function scrollToActiveLine(activeLine) {
+
+            const topOffset = window.innerHeight / 2;
+
+            const lineRect =
+                activeLine.getBoundingClientRect();
+
+            const scrollY =
+                window.scrollY +
+                lineRect.top -
+                topOffset;
+
+            window.scrollTo({
+
+                top: Math.max(0, scrollY),
+
+                behavior: 'smooth'
+            });
+        }
+
+    </script>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+
+</html>
