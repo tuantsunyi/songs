@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>線香花火</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            padding-bottom: 50vh;
+        }
+
+        h1 {
+            margin-top: 210px;
+            padding-left: 5px;
+            font-size: 24px;
+        }
+
+        .lyrics-line {
+            cursor: pointer;
+            margin: 1px 0;
+            font-size: 16px;
+            padding-left: 10px;
+        }
+
+        .lyrics-line:first-of-type {
+            margin-top: 10px;
+        }
+
+        .active-line {
+            color: red;
+            font-weight: bold;
+        }
+
+        #pauseButton {
+            position: fixed;
+            bottom: 20px;
+            right: 5px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+            z-index: 1100;
+        }
+
+        #pauseButton:hover {
+            background-color: #0056b3;
+        }
+
+        #player {
+            position: fixed;
+            top: 10px;
+            padding-left: 5px;
+            z-index: 1000;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>線香花火</h1>
+
+    <div id="player" style="margin-bottom: 20px;"></div>
+
+    <div id="lyrics">
+
+<p class="lyrics-line" data-time="12"> <ruby>浴衣<rt>ゆかた</rt></ruby>の<ruby>袖<rt>そで</rt></ruby>が まだ<ruby>似合<rt>にあ</rt></ruby>わない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">浴衣的衣袖，穿在身上還不太合襯</span></p>
+<p class="lyrics-line" data-time="20"> <ruby>下駄<rt>げた</rt></ruby>の<ruby>音<rt>おと</rt></ruby>が <ruby>夜<rt>よる</rt></ruby>に<ruby>響<rt>ひび</rt></ruby>く <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">木屐的聲音，在夜色中迴響</span></p>
+<p class="lyrics-line" data-time="27"> お<ruby>面<rt>めん</rt></ruby><ruby>屋<rt>や</rt></ruby>の<ruby>灯<rt>あか</rt></ruby>り <ruby>金魚<rt>きんぎょ</rt></ruby>すくい <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">面具攤的燈火，撈金魚的遊戲</span></p>
+<p class="lyrics-line" data-time="32"> <ruby>去年<rt>きょねん</rt></ruby>の<ruby>僕<rt>ぼく</rt></ruby>が <ruby>笑<rt>わら</rt></ruby>ってる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">去年的我，正笑著</span></p>
+<p class="lyrics-line" data-time="39"> <ruby>太鼓<rt>たいこ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>が <ruby>胸<rt>むね</rt></ruby>の<ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">太鼓的聲音，直達心口</span></p>
+<p class="lyrics-line" data-time="46"> ドンドン ドンドン <ruby>夏<rt>なつ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">咚咚、咚咚，夏天即將結束</span></p>
+<p class="lyrics-line" data-time="52"> <ruby>空<rt>そら</rt></ruby>に<ruby>咲<rt>さ</rt></ruby>いて すぐ<ruby>消<rt>き</rt></ruby>えた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在夜空中綻放，轉瞬便消逝</span></p>
+<p class="lyrics-line" data-time="56"> <ruby>花火<rt>はなび</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>かの<ruby>記憶<rt>きおく</rt></ruby>みたい <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">煙火就像某個人的記憶</span></p>
+<p class="lyrics-line" data-time="60"> <ruby>一瞬<rt>いっしゅん</rt></ruby>だけ <ruby>世界<rt>せかい</rt></ruby>を<ruby>照<rt>て</rt></ruby>らして <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">僅僅一瞬，照亮了世界</span></p>
+<p class="lyrics-line" data-time="66"> 「<ruby>見<rt>み</rt></ruby>てた?」って <ruby>訊<rt>き</rt></ruby>く<ruby>間<rt>かん</rt></ruby>もない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">連問一句「你看到了嗎？」的時間都沒有</span></p>
+<p class="lyrics-line" data-time="69"> <ruby>線香花火<rt>せんこうはなび</rt></ruby>の <ruby>最後<rt>さいご</rt></ruby>の<ruby>一粒<rt>ひとつぶ</rt></ruby>が <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">線香煙火的最後一粒火星</span></p>
+<p class="lyrics-line" data-time="75"> ぽとりと <ruby>落<rt>お</rt></ruby>ちた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">輕輕地落了下來</span></p>
+<p class="lyrics-line" data-time="88"> りんご<ruby>飴<rt>あめ</rt></ruby> <ruby>溶<rt>と</rt></ruby>けてく<ruby>赤<rt>あか</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">蘋果糖，那漸漸融化的紅色</span></p>
+<p class="lyrics-line" data-time="90"> <ruby>浴衣<rt>ゆかた</rt></ruby>の<ruby>背中<rt>せなか</rt></ruby> <ruby>遠<rt>とお</rt></ruby>くなった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">穿著浴衣的背影，漸漸遠去</span></p>
+<p class="lyrics-line" data-time="94"> 「また<ruby>来年<rt>らいねん</rt></ruby>」って <ruby>手<rt>て</rt></ruby>を<ruby>振<rt>ふ</rt></ruby>ったけど <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">雖然揮著手說「明年再見」</span></p>
+<p class="lyrics-line" data-time="97"> <ruby>来年<rt>らいねん</rt></ruby>の<ruby>僕<rt>ぼく</rt></ruby>は <ruby>違<rt>ちが</rt></ruby>う<ruby>場所<rt>ばしょ</rt></ruby>にいた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">但隔年的我，已身在別處</span></p>
+<p class="lyrics-line" data-time="102"> <ruby>大人<rt>おとな</rt></ruby>になるって <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">所謂長大成人</span></p>
+<p class="lyrics-line" data-time="104"> こういうことだったんだ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">原來就是這麼一回事</span></p>
+<p class="lyrics-line" data-time="107"> <ruby>空<rt>そら</rt></ruby>に<ruby>咲<rt>さ</rt></ruby>いて すぐ<ruby>消<rt>き</rt></ruby>えた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在夜空中綻放，轉瞬便消逝</span></p>
+<p class="lyrics-line" data-time="110"> <ruby>花火<rt>はなび</rt></ruby>は<ruby>約束<rt>やくそく</rt></ruby>の<ruby>形<rt>かたち</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">煙火是承諾的形狀</span></p>
+<p class="lyrics-line" data-time="114"> <ruby>音<rt>おと</rt></ruby>だけが<ruby>残<rt>のこ</rt></ruby>って <ruby>光<rt>ひかり</rt></ruby>は<ruby>消<rt>き</rt></ruby>える <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">只留下聲音，光芒卻消逝了</span></p>
+<p class="lyrics-line" data-time="120"> それでも <ruby>見上<rt>みあ</rt></ruby>げたくなる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使如此，仍忍不住想抬頭仰望</span></p>
+<p class="lyrics-line" data-time="123"> <ruby>線香花火<rt>せんこうはなび</rt></ruby>の <ruby>火<rt>ひ</rt></ruby>が<ruby>消<rt>き</rt></ruby>えるまで <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">直到線香煙火的火光熄滅</span></p>
+<p class="lyrics-line" data-time="129"> <ruby>僕<rt>ぼく</rt></ruby>らは <ruby>黙<rt>だま</rt></ruby>ってた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我們始終沉默不語</span></p>
+<p class="lyrics-line" data-time="134"> <ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きな<ruby>花火<rt>はなび</rt></ruby>より <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">比起那最盛大的煙火</span></p>
+<p class="lyrics-line" data-time="138"> <ruby>手<rt>て</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の <ruby>小<rt>ちい</rt></ruby>さな<ruby>火<rt>ひ</rt></ruby>のほうが <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">手中那微小的火光</span></p>
+<p class="lyrics-line" data-time="141"> なぜか <ruby>涙<rt>なみだ</rt></ruby>が<ruby>出<rt>で</rt></ruby>る <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">不知為何，更令人落淚</span></p>
+<p class="lyrics-line" data-time="144"> <ruby>消<rt>き</rt></ruby>えないでって <ruby>思<rt>おも</rt></ruby>った <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">心裡想著，請不要消失</span></p>
+<p class="lyrics-line" data-time="151"> <ruby>空<rt>そら</rt></ruby>に<ruby>咲<rt>さ</rt></ruby>いて すぐ<ruby>消<rt>き</rt></ruby>えた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在夜空中綻放，轉瞬便消逝</span></p>
+<p class="lyrics-line" data-time="154"> それでも <ruby>夏<rt>なつ</rt></ruby>は<ruby>美<rt>うつく</rt></ruby>しかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使如此，那個夏天依然美麗</span></p>
+<p class="lyrics-line" data-time="158"> <ruby>祭<rt>まつ</rt></ruby>りのあと <ruby>静<rt>しず</rt></ruby>かな<ruby>町<rt>まち</rt></ruby>で <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">祭典過後，在寂靜的街道上</span></p>
+<p class="lyrics-line" data-time="161"> この<ruby>国<rt>くに</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>を ありがとう <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">謝謝這個國度的夏天</span></p>
+<p class="lyrics-line" data-time="165"> <ruby>線香花火<rt>せんこうはなび</rt></ruby>の <ruby>火<rt>ひ</rt></ruby>が<ruby>落<rt>お</rt></ruby>ちても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使線香煙火的火星已經落下</span></p>
+<p class="lyrics-line" data-time="171"> <ruby>心<rt>こころ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で <ruby>鳴<rt>な</rt></ruby>ってる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">仍在心中迴響著</span></p>
+<p class="lyrics-line" data-time="176"> パチパチ パチパチ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">啪滋啪滋，啪滋啪滋</span></p>
+<p class="lyrics-line" data-time="180"> <ruby>夏<rt>なつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりの<ruby>音<rt>おと</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">那是夏天結束的聲音</span></p>
+
+    </div>
+
+    <button id="pauseButton">Pause</button>
+
+    <script>
+
+        let player;
+        let playerReady = false;
+        let currentLine = null;
+        let timer = null;
+
+        const lines = Array.from(
+            document.querySelectorAll('.lyrics-line')
+        );
+
+
+        // ==========================================
+        // YOUTUBE PLAYER INITIALIZATION
+        // ==========================================
+
+        function onYouTubeIframeAPIReady() {
+
+            player = new YT.Player('player', {
+
+                height: '198',
+                width: '352',
+
+                videoId: 'L2xahEb3GTE',
+
+                playerVars: {
+                    playsinline: 1
+                },
+
+                events: {
+
+                    onReady: function () {
+                        playerReady = true;
+                    },
+
+                    onStateChange: onPlayerStateChange
+                }
+            });
+        }
+
+
+        // ==========================================
+        // HIGHLIGHT ACTIVE LYRIC
+        // ==========================================
+
+        function highlightLyric(currentTime) {
+
+            let activeLine = null;
+
+            for (let i = 0; i < lines.length; i++) {
+
+                const startTime = parseFloat(
+                    lines[i].getAttribute('data-time')
+                );
+
+                const endTime = i + 1 < lines.length
+                    ? parseFloat(
+                        lines[i + 1].getAttribute('data-time')
+                      )
+                    : Infinity;
+
+                if (
+                    currentTime >= startTime &&
+                    currentTime < endTime
+                ) {
+
+                    activeLine = lines[i];
+                    break;
+                }
+            }
+
+            if (activeLine === currentLine) {
+                return;
+            }
+
+            if (currentLine) {
+
+                currentLine.classList.remove(
+                    'active-line'
+                );
+            }
+
+            currentLine = activeLine;
+
+            if (currentLine) {
+
+                currentLine.classList.add(
+                    'active-line'
+                );
+
+                scrollToActiveLine(currentLine);
+            }
+        }
+
+
+        // ==========================================
+        // MONITOR VIDEO PLAYBACK
+        // ==========================================
+
+        function onPlayerStateChange(event) {
+
+            if (timer !== null) {
+
+                clearInterval(timer);
+                timer = null;
+            }
+
+            if (playerReady) {
+
+                highlightLyric(
+                    player.getCurrentTime()
+                );
+            }
+
+            if (event.data === YT.PlayerState.PLAYING) {
+
+                timer = setInterval(function () {
+
+                    highlightLyric(
+                        player.getCurrentTime()
+                    );
+
+                }, 100);
+            }
+        }
+
+
+        // ==========================================
+        // CLICK LYRIC TO SEEK AND PLAY
+        // ==========================================
+
+        lines.forEach(function (line) {
+
+            line.addEventListener('click', function () {
+
+                if (!playerReady) {
+                    return;
+                }
+
+                const time = parseFloat(
+                    this.getAttribute('data-time')
+                );
+
+                player.seekTo(time, true);
+
+                player.playVideo();
+
+                highlightLyric(time);
+            });
+        });
+
+
+        // ==========================================
+        // PAUSE BUTTON
+        // ==========================================
+
+        document.getElementById(
+            'pauseButton'
+        ).addEventListener('click', function () {
+
+            if (playerReady) {
+
+                player.pauseVideo();
+            }
+        });
+
+
+        // ==========================================
+        // SCROLL ACTIVE LYRIC TO CENTER
+        // ==========================================
+
+        function scrollToActiveLine(activeLine) {
+
+            const topOffset = window.innerHeight / 2;
+
+            const lineRect =
+                activeLine.getBoundingClientRect();
+
+            const scrollY =
+                window.scrollY +
+                lineRect.top -
+                topOffset;
+
+            window.scrollTo({
+
+                top: Math.max(0, scrollY),
+
+                behavior: 'smooth'
+            });
+        }
+
+    </script>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+
+</html>
