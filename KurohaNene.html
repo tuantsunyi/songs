@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>黒羽ねね</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            padding-bottom: 50vh;
+        }
+
+        h1 {
+            margin-top: 210px;
+            padding-left: 5px;
+            font-size: 24px;
+        }
+
+        .lyrics-line {
+            cursor: pointer;
+            margin: 1px 0;
+            font-size: 16px;
+            padding-left: 10px;
+        }
+
+        .lyrics-line:first-of-type {
+            margin-top: 10px;
+        }
+
+        .active-line {
+            color: red;
+            font-weight: bold;
+        }
+
+        #pauseButton {
+            position: fixed;
+            bottom: 20px;
+            right: 5px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+            z-index: 1100;
+        }
+
+        #pauseButton:hover {
+            background-color: #0056b3;
+        }
+
+        #player {
+            position: fixed;
+            top: 10px;
+            padding-left: 5px;
+            z-index: 1000;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>黒羽ねね</h1>
+
+    <div id="player" style="margin-bottom: 20px;"></div>
+
+    <div id="lyrics">
+
+<p class="lyrics-line" data-time="20"> あなたがいない<ruby>部屋<rt>へや</rt></ruby>に <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在沒有你的房間裡</span></p>
+<p class="lyrics-line" data-time="25"> <ruby>朝<rt>あさ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>だけが<ruby>差<rt>さ</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">只有清晨的陽光照射進來</span></p>
+<p class="lyrics-line" data-time="32"> いつもの<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>された <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">留在熟悉地方的</span></p>
+<p class="lyrics-line" data-time="38"> <ruby>小<rt>ちい</rt></ruby>さな<ruby>面影<rt>おもかげ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>してる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我仍尋找著那小小的身影</span></p>
+<p class="lyrics-line" data-time="45"> <ruby>最後<rt>さいご</rt></ruby>に<ruby>握<rt>にぎ</rt></ruby>ったその<ruby>手<rt>て</rt></ruby>は <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">最後一次握住的那隻手</span></p>
+<p class="lyrics-line" data-time="48"> <ruby>思<rt>おも</rt></ruby>っていたより<ruby>冷<rt>つめ</rt></ruby>たくて <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">比原先想像的更加冰冷</span></p>
+<p class="lyrics-line" data-time="51"> <ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>えない<ruby>私<rt>わたし</rt></ruby>の<ruby>胸<rt>むね</rt></ruby>に <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在無言以對的我心中</span></p>
+<p class="lyrics-line" data-time="55"> <ruby>静<rt>しず</rt></ruby>かな<ruby>時間<rt>じかん</rt></ruby>だけが<ruby>流<rt>なが</rt></ruby>れた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">只有寂靜的時光緩緩流逝</span></p>
+<p class="lyrics-line" data-time="59"> もっと<ruby>何<rt>なに</rt></ruby>かできたかな <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">是不是還能為你多做些什麼呢</span></p>
+<p class="lyrics-line" data-time="61"> <ruby>何度<rt>なんど</rt></ruby>も<ruby>心<rt>こころ</rt></ruby>に<ruby>問<rt>と</rt></ruby>いかけた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一次又一次地問著自己的心</span></p>
+<p class="lyrics-line" data-time="64"> だけど<ruby>私<rt>わたし</rt></ruby>は<ruby>知<rt>し</rt></ruby>っている <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">但我心裡明白</span></p>
+<p class="lyrics-line" data-time="67"> <ruby>最後<rt>さいご</rt></ruby>までそばにいたこと <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我一直陪伴在你身旁，直到最後</span></p>
+<p class="lyrics-line" data-time="71"> さよならを<ruby>告<rt>つ</rt></ruby>げるその<ruby>時<rt>とき</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在道別的那一刻</span></p>
+<p class="lyrics-line" data-time="75"> <ruby>涙<rt>なみだ</rt></ruby>であなたが<ruby>見<rt>み</rt></ruby>えなかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">淚水模糊了雙眼，看不清你的身影</span></p>
+<p class="lyrics-line" data-time="79"> それでもこの<ruby>手<rt>て</rt></ruby>を<ruby>離<rt>はな</rt></ruby>さずに <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使如此，我仍沒有放開這隻手</span></p>
+<p class="lyrics-line" data-time="83"> あなたのそばにいた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一直陪伴在你身旁</span></p>
+<p class="lyrics-line" data-time="86"> <ruby>悲<rt>かな</rt></ruby>しみは<ruby>消<rt>き</rt></ruby>えなくても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使悲傷無法消散</span></p>
+<p class="lyrics-line" data-time="89"> あの<ruby>日々<rt>ひび</rt></ruby>も<ruby>消<rt>き</rt></ruby>えないから <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">因為那些日子也不會消失</span></p>
+<p class="lyrics-line" data-time="92"> あなたと<ruby>過<rt>す</rt></ruby>ごした<ruby>時間<rt>じかん</rt></ruby>を <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">與你一起度過的時光</span></p>
+<p class="lyrics-line" data-time="95"> <ruby>胸<rt>むね</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>で<ruby>抱<rt>だ</rt></ruby>きしめている <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我依然將它緊緊擁抱在心底</span></p>
+<p class="lyrics-line" data-time="105"> <ruby>笑<rt>わら</rt></ruby>い<ruby>合<rt>あ</rt></ruby>った<ruby>帰<rt>かえ</rt></ruby>り<ruby>道<rt>みち</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一起歡笑的歸途</span></p>
+<p class="lyrics-line" data-time="111"> くだらない<ruby>話<rt>はなし</rt></ruby>をした<ruby>夜<rt>よる</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">聊著無關緊要話題的夜晚</span></p>
+<p class="lyrics-line" data-time="118"> <ruby>何気<rt>なにげ</rt></ruby>ないそんな<ruby>一日<rt>ついたち</rt></ruby>が <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">那樣平凡而不經意的一天</span></p>
+<p class="lyrics-line" data-time="124"> <ruby>今<rt>いま</rt></ruby>では<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>宝物<rt>たからもの</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">如今卻成了珍貴的寶物</span></p>
+<p class="lyrics-line" data-time="131"> <ruby>苦<rt>くる</rt></ruby>しさに<ruby>耐<rt>た</rt></ruby>えていたあなた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">忍受著痛苦的你</span></p>
+<p class="lyrics-line" data-time="134"> <ruby>弱<rt>よわ</rt></ruby>さを<ruby>見<rt>み</rt></ruby>せてくれた<ruby>夜<rt>よる</rt></ruby> <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">願意讓我看見你脆弱一面的那個夜晚</span></p>
+<p class="lyrics-line" data-time="137"> <ruby>私<rt>わたし</rt></ruby>は<ruby>何<rt>なに</rt></ruby>もできないまま <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我什麼也做不了</span></p>
+<p class="lyrics-line" data-time="141"> ただ<ruby>隣<rt>となり</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>を<ruby>待<rt>ま</rt></ruby>った <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">只是陪在你身旁，等待清晨的到來</span></p>
+<p class="lyrics-line" data-time="144"> できることは<ruby>全部<rt>ぜんぶ</rt></ruby>した <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">能做的事情，我全都做了</span></p>
+<p class="lyrics-line" data-time="147"> そう<ruby>思<rt>おも</rt></ruby>えるまでそばにいた <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一直陪伴著你，直到自己能夠這麼認為</span></p>
+<p class="lyrics-line" data-time="151"> だから<ruby>今<rt>いま</rt></ruby>は<ruby>泣<rt>な</rt></ruby>いていても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">所以即使此刻仍在哭泣</span></p>
+<p class="lyrics-line" data-time="154"> <ruby>自分<rt>じぶん</rt></ruby>を<ruby>責<rt>せ</rt></ruby>めたりしない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我也不會再責怪自己</span></p>
+<p class="lyrics-line" data-time="157"> もしも<ruby>時間<rt>じかん</rt></ruby>を<ruby>戻<rt>もど</rt></ruby>せても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使時光能夠倒流</span></p>
+<p class="lyrics-line" data-time="161"> <ruby>私<rt>わたし</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>道<rt>みち</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我仍然會選擇同一條道路</span></p>
+<p class="lyrics-line" data-time="164"> あなたの<ruby>痛<rt>いた</rt></ruby>みも<ruby>分<rt>わ</rt></ruby>け<ruby>合<rt>あ</rt></ruby>って <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">與你一起分擔痛苦</span></p>
+<p class="lyrics-line" data-time="167"> <ruby>最後<rt>さいご</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>いてく <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">一起走到最後</span></p>
+<p class="lyrics-line" data-time="170"> もっと<ruby>優<rt>やさ</rt></ruby>しくできたとか <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">是不是當時可以更加溫柔一些</span></p>
+<p class="lyrics-line" data-time="174"> そんな<ruby>答<rt>こた</rt></ruby>えはいらない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我已不再需要那樣的答案</span></p>
+<p class="lyrics-line" data-time="177"> あなたが<ruby>生<rt>い</rt></ruby>きたその<ruby>日々<rt>ひび</rt></ruby>を <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">你曾經活過的那些日子</span></p>
+<p class="lyrics-line" data-time="181"> <ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごせたことが<ruby>全<rt>すべ</rt></ruby>て <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">能夠與你一同度過，就是一切</span></p>
+<p class="lyrics-line" data-time="197"> <ruby>夜空<rt>よぞら</rt></ruby>を<ruby>見上<rt>みあ</rt></ruby>げても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使仰望夜空</span></p>
+<p class="lyrics-line" data-time="201"> もう<ruby>声<rt>こえ</rt></ruby>は<ruby>聞<rt>き</rt></ruby>こえない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">也再聽不見你的聲音</span></p>
+<p class="lyrics-line" data-time="204"> それでも<ruby>心<rt>こころ</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>には <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使如此，在我的內心深處</span></p>
+<p class="lyrics-line" data-time="208"> あなたがまだ<ruby>生<rt>い</rt></ruby>きてる <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">你依然活著</span></p>
+<p class="lyrics-line" data-time="211"> ありがとうと<ruby>言<rt>い</rt></ruby>えなかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">沒能說出那聲謝謝</span></p>
+<p class="lyrics-line" data-time="214"> <ruby>最後<rt>さいご</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我回想起最後的那個夜晚</span></p>
+<p class="lyrics-line" data-time="217"> <ruby>今<rt>いま</rt></ruby>ならちゃんと<ruby>言<rt>い</rt></ruby>えるよ <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">如今，我終於能好好地說出口了</span></p>
+<p class="lyrics-line" data-time="220"> <ruby>出会<rt>であ</rt></ruby>えてよかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">能夠遇見你，真好</span></p>
+<p class="lyrics-line" data-time="224"> だから<ruby>私<rt>わたし</rt></ruby>は<ruby>歩<rt>ある</rt></ruby>いていく <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">所以我會繼續向前走</span></p>
+<p class="lyrics-line" data-time="228"> あなたを<ruby>忘<rt>わす</rt></ruby>れるためじゃない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">並不是為了忘記你</span></p>
+<p class="lyrics-line" data-time="232"> もらった<ruby>愛<rt>あい</rt></ruby>を<ruby>抱<rt>だ</rt></ruby>きしめて <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">緊緊擁抱你曾給予我的愛</span></p>
+<p class="lyrics-line" data-time="236"> これから<ruby>生<rt>い</rt></ruby>きていく <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">從今以後，繼續活下去</span></p>
+<p class="lyrics-line" data-time="239"> <ruby>涙<rt>なみだ</rt></ruby>に<ruby>濡<rt>ぬ</rt></ruby>れる<ruby>夜<rt>よる</rt></ruby>が<ruby>来<rt>き</rt></ruby>ても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使迎來被淚水浸濕的夜晚</span></p>
+<p class="lyrics-line" data-time="242"> <ruby>寂<rt>さび</rt></ruby>しさに<ruby>立<rt>た</rt></ruby>ち<ruby>止<rt>と</rt></ruby>まっても <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使因為寂寞而停下腳步</span></p>
+<p class="lyrics-line" data-time="245"> あなたのそばでできることは <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">在你身旁所能做的一切</span></p>
+<p class="lyrics-line" data-time="248"> <ruby>最後<rt>さいご</rt></ruby>まで<ruby>全部<rt>ぜんぶ</rt></ruby>やったから <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">因為直到最後，我全都做了</span></p>
+<p class="lyrics-line" data-time="252"> もう<ruby>後悔<rt>こうかい</rt></ruby>はしない <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">所以我不再後悔</span></p>
+<p class="lyrics-line" data-time="255"> <ruby>悲<rt>かな</rt></ruby>しくてもそれでいい <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">即使悲傷，也無妨</span></p>
+<p class="lyrics-line" data-time="259"> あなたと<ruby>過<rt>す</rt></ruby>ごした<ruby>人生<rt>じんせい</rt></ruby>を <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">與你共同度過的人生</span></p>
+<p class="lyrics-line" data-time="262"> <ruby>私<rt>わたし</rt></ruby>はずっと<ruby>大切<rt>たいせつ</rt></ruby>にする <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我將永遠珍惜</span></p>
+<p class="lyrics-line" data-time="265"> いつか<ruby>笑<rt>わら</rt></ruby>える<ruby>日<rt>にち</rt></ruby>が<ruby>来<rt>き</rt></ruby>たら <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">如果有一天，我能再次微笑</span></p>
+<p class="lyrics-line" data-time="269"> <ruby>空<rt>そら</rt></ruby>を<ruby>見上<rt>みあ</rt></ruby>げて<ruby>伝<rt>つた</rt></ruby>えたい <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">我想仰望天空，告訴你</span></p>
+<p class="lyrics-line" data-time="272"> あなたに<ruby>出会<rt>であ</rt></ruby>えてよかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">能夠遇見你，真好</span></p>
+<p class="lyrics-line" data-time="276"> <ruby>最後<rt>さいご</rt></ruby>までそばにいられてよかった <span style="display: inline-block; margin-left: 5px; color:green; font-size: 62%;">能夠陪伴在你身旁直到最後，真好</span></p>
+
+    </div>
+
+    <button id="pauseButton">Pause</button>
+
+    <script>
+
+        let player;
+        let playerReady = false;
+        let currentLine = null;
+        let timer = null;
+
+        const lines = Array.from(
+            document.querySelectorAll('.lyrics-line')
+        );
+
+
+        // ==========================================
+        // YOUTUBE PLAYER INITIALIZATION
+        // ==========================================
+
+        function onYouTubeIframeAPIReady() {
+
+            player = new YT.Player('player', {
+
+                height: '198',
+                width: '352',
+
+                videoId: 'hYDM0etXBtA',
+
+                playerVars: {
+                    playsinline: 1
+                },
+
+                events: {
+
+                    onReady: function () {
+                        playerReady = true;
+                    },
+
+                    onStateChange: onPlayerStateChange
+                }
+            });
+        }
+
+
+        // ==========================================
+        // HIGHLIGHT ACTIVE LYRIC
+        // ==========================================
+
+        function highlightLyric(currentTime) {
+
+            let activeLine = null;
+
+            for (let i = 0; i < lines.length; i++) {
+
+                const startTime = parseFloat(
+                    lines[i].getAttribute('data-time')
+                );
+
+                const endTime = i + 1 < lines.length
+                    ? parseFloat(
+                        lines[i + 1].getAttribute('data-time')
+                      )
+                    : Infinity;
+
+                if (
+                    currentTime >= startTime &&
+                    currentTime < endTime
+                ) {
+
+                    activeLine = lines[i];
+                    break;
+                }
+            }
+
+            if (activeLine === currentLine) {
+                return;
+            }
+
+            if (currentLine) {
+
+                currentLine.classList.remove(
+                    'active-line'
+                );
+            }
+
+            currentLine = activeLine;
+
+            if (currentLine) {
+
+                currentLine.classList.add(
+                    'active-line'
+                );
+
+                scrollToActiveLine(currentLine);
+            }
+        }
+
+
+        // ==========================================
+        // MONITOR VIDEO PLAYBACK
+        // ==========================================
+
+        function onPlayerStateChange(event) {
+
+            if (timer !== null) {
+
+                clearInterval(timer);
+                timer = null;
+            }
+
+            if (playerReady) {
+
+                highlightLyric(
+                    player.getCurrentTime()
+                );
+            }
+
+            if (event.data === YT.PlayerState.PLAYING) {
+
+                timer = setInterval(function () {
+
+                    highlightLyric(
+                        player.getCurrentTime()
+                    );
+
+                }, 100);
+            }
+        }
+
+
+        // ==========================================
+        // CLICK LYRIC TO SEEK AND PLAY
+        // ==========================================
+
+        lines.forEach(function (line) {
+
+            line.addEventListener('click', function () {
+
+                if (!playerReady) {
+                    return;
+                }
+
+                const time = parseFloat(
+                    this.getAttribute('data-time')
+                );
+
+                player.seekTo(time, true);
+
+                player.playVideo();
+
+                highlightLyric(time);
+            });
+        });
+
+
+        // ==========================================
+        // PAUSE BUTTON
+        // ==========================================
+
+        document.getElementById(
+            'pauseButton'
+        ).addEventListener('click', function () {
+
+            if (playerReady) {
+
+                player.pauseVideo();
+            }
+        });
+
+
+        // ==========================================
+        // SCROLL ACTIVE LYRIC TO CENTER
+        // ==========================================
+
+        function scrollToActiveLine(activeLine) {
+
+            const topOffset = window.innerHeight / 2;
+
+            const lineRect =
+                activeLine.getBoundingClientRect();
+
+            const scrollY =
+                window.scrollY +
+                lineRect.top -
+                topOffset;
+
+            window.scrollTo({
+
+                top: Math.max(0, scrollY),
+
+                behavior: 'smooth'
+            });
+        }
+
+    </script>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+
+</html>
